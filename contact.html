@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>İletişim | Kaan Karadeniz</title>
+        <link href="style.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <header>
+            <div class="bar">
+                <a class="brand" href="index.html">KK<span>.</span></a>
+                <button aria-expanded="false" aria-label="Menüyü aç" id="menu-icon">☰</button>
+                <nav class="navbar">
+                    <a href="index.html">Ana Sayfa</a>
+                    <a href="about.html">Hakkımda</a>
+                    <a href="projects.html">İlgi Alanlarım</a>
+                    <a aria-current="page" href="contact.html">İletişim</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section>
+                <p class="eyebrow">03 / İLETİŞİM</p>
+                <h1>İletişim<span>.</span></h1>
+                <p class="lead">Özgeçmişim hakkında görüşlerinizi aşağıdaki örnek formda yazabilirsiniz.</p>
+            </section>
+            <section class="contact">
+                <article>
+                    <h2>Mesaj formu</h2>
+                    <form id="contact-form">
+                        <label for="name">Adınız</label>
+                        <input id="name" name="name" required=""/>
+                        <label for="email">E-posta</label>
+                        <input id="email" name="email" required="" type="email"/>
+                        <label for="message">Mesajınız</label>
+                        <textarea id="message" name="message" required="" rows="5"></textarea>
+                        <button class="button" type="submit">Formu kontrol et</button>
+                        <p id="status" role="status">Bu örnek form sunucuya mesaj göndermez.</p>
+                    </form>
+                </article>
+                <article>
+                    <h2>Üniversitem</h2>
+                    <p>İstanbul Nişantaşı Üniversitesi · İstanbul</p>
+                    <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Istanbul%20Nisantasi%20Universitesi%20NeoTech%20Kampus&amp;output=embed" title="Nişantaşı Üniversitesi haritası"></iframe>
+                </article>
+            </section>
+        </main>
+        <footer>
+            © 2026 Kaan Karadeniz · Özgeçmiş
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
